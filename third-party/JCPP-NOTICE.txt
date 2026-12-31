@@ -1,0 +1,14 @@
+This distribution includes JCPP 1.4.14 (org.anarres:jcpp:1.4.14).
+Anarres C Preprocessor, Copyright (c) 2007-2015, Shevek.
+Licensed under the Apache License, Version 2.0; see JCPP-LICENSE.txt.
+
+Project: https://github.com/shevek/jcpp
+Released source: https://repo.maven.apache.org/maven2/org/anarres/jcpp/1.4.14/jcpp-1.4.14-sources.jar
+Original Maven binary SHA-256:
+e47d785bff4d116bf5223b96aabd57a03498a91bd259b4919ded6c511b47cc8c
+
+The original compiled library classes are bundled without source modifications.
+Fabric Loom adds library metadata to the nested JAR for loading. Unified Renderer
+implements its own adapters. Only the embeddable core is used; optional command-line
+and Ant integration dependencies are not included. SLF4J is provided by Minecraft.
+This is the original Apache-licensed JCPP, not the separately licensed Iris GLSL fork.

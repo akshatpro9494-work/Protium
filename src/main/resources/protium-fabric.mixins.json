@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.unifiedrenderer.integration.mixin",
+  "plugin": "dev.unifiedrenderer.integration.FabricMixins",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "FabricFeatureMixin",
+    "FabricFeatureMixin$Items",
+    "FabricFeatureMixin$BlockModels",
+    "FabricRendererMixin",
+    "FabricRendererMixin$Quad",
+    "FabricRendererMixin$Blocks"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,76 @@
+Protium License 1.0
+
+Copyright (c) 2026 AkshatPro9494. All rights that are not given below
+are reserved.
+
+"Protium" means the mod, its source code, shaders, pictures and documents.
+Parts made by others have their own licenses; see section 5.
+"The author" means AkshatPro9494.
+
+1. What you may do, free of charge
+
+   a. Play. Use the files that the author publishes, unchanged, for any purpose,
+      alone or on servers. Videos, streams and pictures of the game with
+      Protium are yours, also when you earn money with them.
+
+   b. Read. Look at the source code to understand how Protium works, to check
+      that it is safe and to learn from it. Ideas, methods and facts that you
+      learn are free for everyone; only the code and the other content are
+      covered by this license.
+
+   c. Find and fix faults. Change and build Protium for yourself, on your own
+      devices, to look for faults, to test a repair or to try something out.
+
+   d. Give repairs back. Quote the lines that a report needs, and offer changes
+      to the author, also through a copy (fork) on the site that hosts the
+      source code, as long as that copy serves this purpose. By offering a
+      change you allow the author to use, change and publish it as part of
+      Protium under this or a later license.
+
+   e. Make mod packs. A pack may name Protium so that players or launchers
+      download it from the pages of the author, or contain the unchanged file
+      that the author published there. Name Protium in the list of mods, and
+      take no money for the pack or for access to it.
+
+   f. Work together with it. Another mod may detect Protium, call it and adapt
+      itself to it, without containing any of its code.
+
+2. What you may not do
+
+   a. Copy code, shaders or other content of Protium, whole or in part, changed,
+      translated into another language or rewritten closely after it, by hand or
+      with a tool, into another mod, program or shader pack.
+
+   b. Publish or pass on a changed version of Protium, or a program built from
+      its source code, except as section 1 d allows.
+
+   c. Upload Protium to other download pages, sell it, or put it behind
+      payments, advertisements or other files.
+
+   d. Use the name Protium or its icon for something else, or say that the
+      author supports something when they do not.
+
+   e. Remove or change this license or the notices of Protium.
+
+3. Other permission
+
+   The author may allow more. That counts only in writing and only for what it
+   names. What the law allows you regardless of a license stays allowed.
+
+4. End of the permission
+
+   If you break this license, your permission ends. It returns when you stop
+   and put things right within 30 days after you were told, for the first time.
+
+5. Parts of others
+
+   Protium contains JCPP by Anarres, under the Apache License 2.0. Its license
+   and notice are in META-INF/licenses inside the mod file and in third-party in
+   the source code. Minecraft belongs to Mojang and Microsoft; Protium is not an
+   official Minecraft product and not approved by or connected with either.
+
+6. No warranty
+
+   PROTIUM IS PROVIDED AS IT IS, WITHOUT ANY WARRANTY. AS FAR AS THE LAW ALLOWS,
+   THE AUTHOR IS NOT LIABLE FOR ANY DAMAGE THAT COMES FROM PROTIUM OR FROM ITS
+   USE, WHATEVER THE LEGAL GROUND.
